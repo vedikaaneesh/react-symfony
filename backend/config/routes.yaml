@@ -1,0 +1,10 @@
+controllers:
+    resource:
+        path: ../src/Controller/
+        namespace: App\Controller
+    type: attribute
+profile_images:
+    path: /uploads/profile_images/{filename}
+    controller: Symfony\Bundle\FrameworkBundle\Controller\RedirectController::class
+    defaults:
+        path: '%kernel.project_dir%/public/uploads/profile_images/{filename}'

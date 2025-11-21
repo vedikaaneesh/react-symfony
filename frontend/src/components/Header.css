@@ -1,0 +1,51 @@
+.header {
+  background: #0a347d;
+  color: white;
+  padding: 16px 28px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.user-section {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Default Initial (U) icon */
+.user-icon {
+  background: #1e4fa3;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+/* Profile image (when user uploads) */
+.header-profile-pic {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid white;
+}
+
+.logout {
+  cursor: pointer;
+  opacity: 0.9;
+  transition: 0.2s;
+}
+
+.logout:hover {
+  opacity: 1;
+}

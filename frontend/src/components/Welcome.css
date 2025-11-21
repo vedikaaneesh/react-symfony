@@ -1,0 +1,19 @@
+.welcome-layout {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #90b1da;
+  font-family: "Poppins", sans-serif;
+}
+
+.main-body {
+  display: flex;
+  flex: 1;
+}
+
+.content-area {
+  flex: 1;
+  padding: 25px;
+  overflow-y: auto;
+  background: linear-gradient(135deg, #7db9e8 0%, #0849b8 100%);
+}
